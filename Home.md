@@ -22,4 +22,6 @@ Park data for The State of Rhode Island can be found at https://github.com/401od
 ## Resources
 
 ### Icons
-Social media icons can be found at https://www.iconfinder.com/iconsets/vintage-icon-set-for-bloggers.
+* [Social media icons](https://www.iconfinder.com/iconsets/vintage-icon-set-for-bloggers) used in the footer
+* [The Noun Project](https://thenounproject.com/) has a wide array of visual assets collections
+* [Iconic](https://useiconic.com/) is a single, very detailed set of web icons, but it doesn't seem to have the activity icons we need
