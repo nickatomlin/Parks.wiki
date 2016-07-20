@@ -2,7 +2,7 @@ Welcome to the Parks wiki!
 
 ## Data
 
-Park data for The State of Rhode Island can be found at https://github.com/401ode/RI-Recreational-Areas. GetOutdoorsRI is powered by Sheetsee.js, which imports data from Google Spreadsheets. The data used in this project is stored at https://docs.google.com/spreadsheets/d/1-b4W49NM4tf4_Ysnvv8oqbCAcapi-t6-mN2wFvbkbw4/edit#gid=0.
+Park data for The State of Rhode Island can be found at https://github.com/401ode/RI-Recreational-Areas. GetOutdoorsRI is powered by Sheetsee.js, which imports data from Google Spreadsheets. The data used in this project is stored [here](https://docs.google.com/spreadsheets/d/1-b4W49NM4tf4_Ysnvv8oqbCAcapi-t6-mN2wFvbkbw4/edit#gid=0).
 
 ### Use Cases for Rhode Island Park Data
 * Finding leisure activities
