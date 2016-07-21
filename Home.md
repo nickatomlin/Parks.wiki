@@ -16,6 +16,7 @@ Park data for The State of Rhode Island can be found at https://github.com/401od
 * Finding accessible parks
 * Feeding data to TripAdvisor/AllTrails/etc.
 * Feeding data to national park organizations
+* Feeding data to maps services
 * Gathering and centrally recording visitor reviews and descriptions of parks
 * Centrally recording environmental data regarding outdoor parks (e.g., tree data, water quality data)
 
