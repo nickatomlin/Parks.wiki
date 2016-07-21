@@ -23,5 +23,6 @@ Park data for The State of Rhode Island can be found at https://github.com/401od
 
 ### Icons
 * [Social media icons](https://www.iconfinder.com/iconsets/vintage-icon-set-for-bloggers) used in the footer
+* Alternative activity icons can be found [here](https://www.iconfinder.com/iconsets/sports-android-l-lollipop-icon-pack) (paddling, running, biking) and [here](https://www.iconfinder.com/iconsets/sport-2-android-l-lollipop-icon-pack) (walking, swimming, hiking)
 * [The Noun Project](https://thenounproject.com/) has a wide array of visual assets collections
 * [Iconic](https://useiconic.com/) is a single, very detailed set of web icons, but it doesn't seem to have the activity icons we need
